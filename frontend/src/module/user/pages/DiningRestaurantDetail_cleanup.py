@@ -1,6 +1,8 @@
 
 import os
 
+import utils.transport
+import utils.session
 filepath = r"c:\Grhapoch\frontend\src\module\user\pages\DiningRestaurantDetail.jsx"
 
 with open(filepath, 'r', encoding='utf-8') as f:
